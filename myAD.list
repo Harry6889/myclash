@@ -5,6 +5,7 @@ DOMAIN-SUFFIX,gator.volces.com
 DOMAIN-SUFFIX,doubleclick.net
 DOMAIN-SUFFIX,nr-data.net
 DOMAIN-SUFFIX,datagets.cc
+DOMAIN,game.bilibili.com
 
 # ===== 百度广告 =====
 DOMAIN-SUFFIX,cbjs.baidu.com
